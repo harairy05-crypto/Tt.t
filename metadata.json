@@ -1,0 +1,7 @@
+{
+  "name": "Organize your time with Alharairy ",
+  "description": "A comprehensive app to help you organize your day by integrating studies, daily tasks, and worship. It aims to motivate you towards achievement and balance between practical and spiritual aspects of your life.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
